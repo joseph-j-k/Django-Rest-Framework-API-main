@@ -1,0 +1,99 @@
+# Python virtual environments
+venv/
+.venv/
+ENV/
+env/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Django stuff
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# If using Django collectstatic
+static/
+
+# Sensitive or runtime files
+*.pem
+*.key
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+coverage.xml
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Windows Python egg cache
+*.egg-info/
+
+# Uploaded user assets (do not commit user-uploaded images/proofs)
+Assets/user_photos/
+Assets/user_proof/
+
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
+
+# environment files
+.env
+.env.local
+.env.*.local
+
+# PyCharm
+*.iml
+
+# Jupyter
+.ipynb_checkpoints
+
+# Ignore compiled C files
+*.c
+
+# Misc
+coverage/
+
+# Ensure secret files are excluded
+secrets.json
+
+# End of .gitignore
